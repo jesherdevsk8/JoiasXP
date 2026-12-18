@@ -3,6 +3,10 @@
 Versions follow `MAJOR.MINOR.PATCH`: fixes bump PATCH (1.0.1), new features bump MINOR (1.1.0).
 Update `version`/`modversion` in both `mod.info` files on every release.
 
+## Planned
+
+- Own XP Pill icon (currently the vanilla Caffeine Pills icon and model, so both look alike in the inventory). Draw it in `art/` as SVG, export a 32x32 `media/textures/Item_JXP_XPPill.png` and point `Icon` in `scripts/JoiasXP.txt` to it.
+
 ## 1.0.0 - 2026-12-18
 
 First public release.
