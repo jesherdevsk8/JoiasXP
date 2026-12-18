@@ -6,7 +6,7 @@ description=
 description=[h2]How it works[/h2]
 description=[list]
 description=[*][b]Trade:[/b] right-click one or several pieces of jewelry and choose "Trade selected jewelry". There is also "Trade all jewelry in inventory".
-description=[*][b]Points:[/b] gem = 3, gold = 2, silver = 1. Each pill costs 1 point by default (sandbox). Leftover jewelry stays with you.
+description=[*][b]Points:[/b] gem = 3, gold = 2, silver = 1. Each pill costs 6 points (2 gem, 3 gold or 6 silver pieces) and gives 25 XP by default (both adjustable in the sandbox). Leftover jewelry stays with you.
 description=[*][b]Rolled skill:[/b] each pill gets a random skill, much more likely your lowest ones. Skills at level 10 never drop.
 description=[*][b]Take:[/b] right-click the pill (or select many and "Take all"). About 3 seconds with the vanilla progress bar.
 description=[*][b]Summary:[/b] hover the pill to see its skill and owner.
@@ -36,7 +36,7 @@ description=Troque as joias que voce pega dos zumbis por Pilulas de XP. Leve, es
 description=
 description=[list]
 description=[*][b]Trocar:[/b] botao direito em uma ou varias joias e "Trocar joias selecionadas". Tambem tem "Trocar todas as joias do inventario".
-description=[*][b]Pontos:[/b] pedra preciosa = 3, ouro = 2, prata = 1. Cada pilula custa 1 ponto (padrao, ajustavel no sandbox). O que sobra fica com voce.
+description=[*][b]Pontos:[/b] pedra preciosa = 3, ouro = 2, prata = 1. Cada pilula custa 6 pontos (2 joias com pedra, 3 de ouro ou 6 de prata) e da 25 de XP (padrao, ajustavel no sandbox). O que sobra fica com voce.
 description=[*][b]Habilidade sorteada:[/b] muito mais chance para as suas habilidades mais baixas. Habilidade no 10 nunca sai.
 description=[*][b]Tomar:[/b] botao direito na pilula (ou selecione varias e "Tomar todas"). Cerca de 3 segundos.
 description=[*]So o personagem que trocou pode tomar a pilula (conta Steam + personagem). Morreu, perdeu.
@@ -48,7 +48,7 @@ description=[/list]
 description=
 description=Somente multiplayer. No solo so funciona com o jogo em -debug, para testar.
 description=
-description=Mod ID: JoiasXP
+description=Mod ID: JewelryForXP
 description=License: MIT
 tags=Build 42;Items;Multiplayer;QoL
 visibility=public

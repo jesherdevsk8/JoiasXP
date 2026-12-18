@@ -14,6 +14,7 @@ JXP.MAX_LEVEL = 10
 JXP.TRADE_BATCH = 50
 JXP.PILL_BATCH = 25
 JXP.MAX_BATCHES = 10
+JXP.MAX_TRADE = JXP.TRADE_BATCH * JXP.MAX_BATCHES   -- joias por clique
 
 function JXP.sanitizeIds(ids, max)
     local out, seen, scanned = {}, {}, 0
@@ -85,10 +86,10 @@ function JXP.perkName(perk)
 end
 
 local DEFAULTS = {
-    TradeCost = 1,
-    PillXPMode = 2,          -- 1 = XP fixa, 2 = % do proximo nivel
+    TradeCost = 6,           -- divide 1, 2 e 3: joias de um tipo nao sobram ponto
+    PillXPMode = 1,          -- 1 = XP fixa, 2 = % do proximo nivel (fixa: nivel alto fica lento como no vanilla)
     PillXPPercent = 10,
-    PillXPFixed = 150,
+    PillXPFixed = 25,        -- horda de 4000 zumbis ~ +2 niveis espalhados
     WeightExponent = 2.0,
     BonusSkills = "Sprinting;Lightfoot;Nimble;Sneak;Fitness;Strength;Glassmaking",
     BonusMultiplier = 2.0,
@@ -179,17 +180,37 @@ function JXP.filterJewels(player, items)
     return list, total
 end
 
-function JXP.collectJewels(player)
-    local all = {}
+function JXP.sumValues(list)
+    local total = 0
+    for i = 1, #list do total = total + JXP.jewelValue(list[i]) end
+    return total
+end
+
+-- Joias trocaveis do inventario principal, ate max (o menu nao precisa de mais).
+function JXP.inventoryJewels(player, max)
+    local out = {}
     local items = player:getInventory():getItems()
     for i = 0, items:size() - 1 do
-        all[#all + 1] = items:get(i)
+        if #out >= max then break end
+        local item = items:get(i)
+        if JXP.isTradeableJewel(player, item) then out[#out + 1] = item end
     end
-    return JXP.filterJewels(player, all)
+    return out
+end
+
+-- As primeiras joias trocaveis, ate o limite de um clique (mesma conta do menu).
+function JXP.firstJewels(player, items, max)
+    local out = {}
+    for i = 1, #items do
+        if #out >= max then break end
+        local item = items[i]
+        if item and JXP.isTradeableJewel(player, item) then out[#out + 1] = item end
+    end
+    return out
 end
 
 function JXP.tradeCost()
-    return math.max(1, math.floor(tonumber(JXP.opt("TradeCost")) or 1))
+    return math.max(1, math.floor(tonumber(JXP.opt("TradeCost")) or 6))
 end
 
 function JXP.pillsFor(total)
@@ -307,7 +328,8 @@ function JXP.isPillOwner(player, item)
 end
 
 -- Bebidas aceitas: tipos de fluido do B42 (media/scripts, "fluid <Nome>").
-JXP.WATER_SIP = 0.1   -- litros por pilula
+JXP.WATER_SIP = 0.02  -- litros por pilula: 1 L = 50 pilulas
+JXP.SIP_EPS = 0.0001  -- float: o ultimo gole pode sobrar como 0.0199..., ainda conta
 JXP.DRINKS = { Water = true,
                CarbonatedWater = true,
                Cola = true,
@@ -321,8 +343,17 @@ local function isPillDrink(fluidType)
     return startsWithAny(fluidType, JXP.DRINK_PREFIXES)
 end
 
+-- No chao o liquido fica no objeto do mundo, nao no item (como o vanilla le).
+function JXP.fluidOf(item)
+    if not item or not item.getFluidContainer then return nil end
+    local fc = item:getFluidContainer()
+    if fc then return fc end
+    local world = item.getWorldItem and item:getWorldItem()
+    return world and world.getFluidContainer and world:getFluidContainer() or nil
+end
+
 function JXP.drinkAmount(item)
-    local fc = item and item.getFluidContainer and item:getFluidContainer()
+    local fc = JXP.fluidOf(item)
     if not fc or fc:isEmpty() then return 0 end
     local fluid = fc:getPrimaryFluid()
     local t = fluid and fluid:getFluidTypeString()
@@ -331,11 +362,11 @@ function JXP.drinkAmount(item)
 end
 
 local function hasSip(item)
-    return JXP.drinkAmount(item) >= JXP.WATER_SIP
+    return JXP.drinkAmount(item) + JXP.SIP_EPS >= JXP.WATER_SIP
 end
 
 function JXP.sipsIn(item)
-    return math.floor(JXP.drinkAmount(item) / JXP.WATER_SIP + 0.0001)
+    return math.floor((JXP.drinkAmount(item) + JXP.SIP_EPS) / JXP.WATER_SIP)
 end
 
 function JXP.findWater(player)
@@ -379,7 +410,7 @@ end
 
 function JXP.pillXP(perk, level)
     if tonumber(JXP.opt("PillXPMode")) == 1 then
-        return tonumber(JXP.opt("PillXPFixed")) or 150
+        return tonumber(JXP.opt("PillXPFixed")) or 25
     end
     local pct = (tonumber(JXP.opt("PillXPPercent")) or 10) / 100
     local nextLevelXP = perk:getXpForLevel(level + 1) or 0

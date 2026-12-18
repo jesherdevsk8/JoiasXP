@@ -13,6 +13,9 @@ local function idsOf(items)
 end
 
 local function onTrade(player, jewels)
+    -- corta antes de ordenar: troca as mesmas joias que o menu contou
+    local firsts = JXP.firstJewels(player, jewels, JXP.MAX_TRADE)
+    if #firsts > 0 then jewels = firsts end
     local code, arg = JXP.checkTrade(player, jewels)
     if code then return warn(player, code, arg) end
     local list = JXP.filterJewels(player, jewels)
@@ -68,7 +71,7 @@ local function onTakePills(player, pills)
     end
     if sips <= 0 then return warn(player, "no_water") end
     if sips < #mine then
-        firstCode = firstCode or "no_water"
+        -- toma so o que a bebida cobre, sem aviso (assustava como erro)
         local cut = {}
         for i = 1, sips do cut[i] = mine[i] end
         mine = cut
@@ -92,11 +95,11 @@ local function onTakePills(player, pills)
     if firstCode then warn(player, firstCode) end
 end
 
-local function tradeTooltip(player, jewels)
-    local _, total = JXP.filterJewels(player, jewels)
+-- Mostra so o que um clique troca (no maximo JXP.MAX_TRADE joias).
+local function tradeTooltip(count, total)
     local tip = ISInventoryPaneContextMenu.addToolTip()
     tip:setName(getText("IGUI_JXP_TT_Title"))
-    tip.description = getText("IGUI_JXP_TT_Selected", tostring(#jewels), tostring(total))
+    tip.description = getText("IGUI_JXP_TT_Selected", tostring(count), tostring(total))
         .. " <LINE> " .. getText("IGUI_JXP_TT_Values",
             tostring(JXP.GEM_VALUE), tostring(JXP.GOLD_VALUE), tostring(JXP.SILVER_VALUE))
         .. " <LINE> " .. getText("IGUI_JXP_TT_Cost", tostring(JXP.tradeCost()))
@@ -105,10 +108,9 @@ local function tradeTooltip(player, jewels)
     return tip
 end
 
-local function addTradeOption(context, player, label, jewels)
-    local _, total = JXP.filterJewels(player, jewels)
+local function addTradeOption(context, player, label, jewels, count, total)
     local option = context:addOption(getText(label, tostring(JXP.pillsFor(total))), player, onTrade, jewels)
-    option.toolTip = tradeTooltip(player, jewels)
+    option.toolTip = tradeTooltip(count, total)
 end
 
 local function onFillInventoryObjectContextMenu(playerNum, context, items)
@@ -118,15 +120,25 @@ local function onFillInventoryObjectContextMenu(playerNum, context, items)
     local actualItems = ISInventoryPane.getActualItems(items)
     if not actualItems then return end
 
-    local pills, jewels = {}, {}
+    -- Para de juntar no limite de um clique: selecoes enormes nao travam o menu.
+    local maxPills = JXP.PILL_BATCH * JXP.MAX_BATCHES
+    local pills, jewels, blocked = {}, {}, nil
     for i = 1, #actualItems do
+        if #jewels >= JXP.MAX_TRADE and #pills >= maxPills then break end
         local item = actualItems[i]
-        if JXP.isPill(item) then
-            pills[#pills + 1] = item
-        elseif JXP.jewelValue(item) > 0 then
-            jewels[#jewels + 1] = item
+        local t = item:getFullType()
+        if t == JXP.PILL_TYPE then
+            if #pills < maxPills then pills[#pills + 1] = item end
+        elseif #jewels < JXP.MAX_TRADE and JXP.jewelValueOfType(t) > 0 then
+            if JXP.isTradeableJewel(player, item) then
+                jewels[#jewels + 1] = item
+            elseif not blocked then
+                blocked = item
+            end
         end
     end
+    -- so joias vestidas/favoritadas: mostra a opcao para o clique avisar o motivo
+    if #jewels == 0 and blocked then jewels[1] = blocked end
 
     if #pills == 1 then
         local perk = JXP.pillPerk(pills[1])
@@ -138,10 +150,12 @@ local function onFillInventoryObjectContextMenu(playerNum, context, items)
     end
 
     if #jewels > 0 then
-        addTradeOption(context, player, "IGUI_JXP_OptTradeSelected", jewels)
-        local all = JXP.collectJewels(player)
-        if #all > #jewels then
-            addTradeOption(context, player, "IGUI_JXP_OptTradeAll", all)
+        local count = (jewels[1] == blocked) and 0 or #jewels
+        local total = (count > 0) and JXP.sumValues(jewels) or 0
+        addTradeOption(context, player, "IGUI_JXP_OptTradeSelected", jewels, count, total)
+        local all = JXP.inventoryJewels(player, JXP.MAX_TRADE)
+        if #all > count then
+            addTradeOption(context, player, "IGUI_JXP_OptTradeAll", all, #all, JXP.sumValues(all))
         end
     end
 end

@@ -83,7 +83,7 @@ function JXP_Server.usePills(player, itemIds)
         if itemCode then
             firstError = firstError or itemCode
         else
-            if drink and JXP.drinkAmount(drink) < JXP.WATER_SIP then drink = JXP.findWater(player) end
+            if drink and JXP.drinkAmount(drink) + JXP.SIP_EPS < JXP.WATER_SIP then drink = JXP.findWater(player) end
             if not drink then firstError = firstError or "no_water"; break end
 
             -- habilidade ja no 10: sorteia outra

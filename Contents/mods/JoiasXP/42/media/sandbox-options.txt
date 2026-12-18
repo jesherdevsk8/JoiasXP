@@ -1,12 +1,12 @@
 VERSION = 1,
 
 option JoiasXP.TradeCost = {
-	type = integer, min = 1, max = 100, default = 1,
+	type = integer, min = 1, max = 100, default = 6,
 	page = JoiasXP, translation = JoiasXP_TradeCost,
 }
 
 option JoiasXP.PillXPMode = {
-	type = enum, numValues = 2, default = 2,
+	type = enum, numValues = 2, default = 1,
 	page = JoiasXP, translation = JoiasXP_PillXPMode,
 }
 
@@ -16,7 +16,7 @@ option JoiasXP.PillXPPercent = {
 }
 
 option JoiasXP.PillXPFixed = {
-	type = integer, min = 1, max = 100000, default = 150,
+	type = integer, min = 1, max = 100000, default = 25,
 	page = JoiasXP, translation = JoiasXP_PillXPFixed,
 }
 

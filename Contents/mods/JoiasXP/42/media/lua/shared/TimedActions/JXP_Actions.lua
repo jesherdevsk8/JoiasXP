@@ -5,6 +5,23 @@
 require "TimedActions/ISBaseTimedAction"
 local JXP = require "JoiasXP_Shared"
 
+-- Barra de progresso na linha do item no inventario (como o vanilla).
+local function jobItems(character, ids)
+    local inv, out = character:getInventory(), {}
+    for _, id in ipairs(ids or {}) do
+        local item = inv:getItemById(id)
+        if item then out[#out + 1] = item end
+    end
+    return out
+end
+
+local function setJob(items, jobType, delta)
+    for i = 1, #(items or {}) do
+        if jobType then items[i]:setJobType(jobType) end
+        items[i]:setJobDelta(delta)
+    end
+end
+
 JXP_TradeAction = ISBaseTimedAction:derive("JXP_TradeAction")
 JXP_TradeAction.BASE_TIME = 60     -- 60 = 1s
 JXP_TradeAction.PER_JEWEL = 4
@@ -14,15 +31,23 @@ function JXP_TradeAction:isValid()
     return JXP.hasAnyId(self.character, self.itemIds, JXP.TRADE_BATCH)
 end
 
+function JXP_TradeAction:update()
+    setJob(self.jobItems, nil, self:getJobDelta())
+end
+
 function JXP_TradeAction:start()
     self:setActionAnim(CharacterActionAnims.Craft)
+    self.jobItems = jobItems(self.character, self.itemIds)
+    setJob(self.jobItems, getText("IGUI_JXP_TT_Title"), 0.0)
 end
 
 function JXP_TradeAction:stop()
+    setJob(self.jobItems, nil, 0.0)
     ISBaseTimedAction.stop(self)
 end
 
 function JXP_TradeAction:perform()
+    setJob(self.jobItems, nil, 0.0)
     ISBaseTimedAction.perform(self)
 end
 
@@ -57,18 +82,39 @@ function JXP_PillAction:isValid()
     return JXP.hasAnyId(self.character, self.itemIds, JXP.PILL_BATCH)
 end
 
+-- Animacao de beber do vanilla (ISDrinkFluidAction), com a bebida na mao.
 function JXP_PillAction:start()
-    local first = self.itemIds and self.itemIds[1]
-    local item = first and self.character:getInventory():getItemById(first)
-    if item then self:setOverrideHandModels(nil, item) end
-    self:setActionAnim(CharacterActionAnims.TakePills)
+    local drink = JXP.findWater(self.character)
+    if drink then
+        local eatType = drink:getEatType()
+        self:setAnimVariable("FoodType", eatType or "bottle")
+        if eatType == "Pot" or eatType == "PotForged" then
+            self:setOverrideHandModels(drink, nil)
+        else
+            self:setOverrideHandModels(nil, drink)
+        end
+        self:setActionAnim(CharacterActionAnims.Drink)
+    else
+        local first = self.itemIds and self.itemIds[1]
+        local item = first and self.character:getInventory():getItemById(first)
+        if item then self:setOverrideHandModels(nil, item) end
+        self:setActionAnim(CharacterActionAnims.TakePills)
+    end
+    self.jobItems = jobItems(self.character, self.itemIds)
+    setJob(self.jobItems, getText("ContextMenu_Take_pills"), 0.0)
+end
+
+function JXP_PillAction:update()
+    setJob(self.jobItems, nil, self:getJobDelta())
 end
 
 function JXP_PillAction:stop()
+    setJob(self.jobItems, nil, 0.0)
     ISBaseTimedAction.stop(self)
 end
 
 function JXP_PillAction:perform()
+    setJob(self.jobItems, nil, 0.0)
     ISBaseTimedAction.perform(self)
 end
 
