@@ -7,7 +7,7 @@ Guide for AI coding agents working on this repository, whatever the tool or mode
 **Jewelry for XP (Joias por XP)** is a Project Zomboid **Build 42** mod in Lua. Players trade jewelry looted from zombies for XP Pills; each pill carries a rolled skill (lowest skills much more likely) and is bound to the character who traded. It is made for multiplayer, where the server is authoritative. In singleplayer it only runs with the game in `-debug`, for testing (`JXP.isEnabled`).
 
 - Mod ID: `JewelryForXP`. Internal names (folders, Lua files, `JXP_*` keys, the `JoiasXP` network module and sandbox namespace) keep `JoiasXP`.
-- Steam Workshop ID: not published yet. After the first upload, the uploader writes `id=` into `workshop.txt`.
+- Steam Workshop ID: `3858517271`
 - This repository **is** the Workshop upload folder. The in-game uploader sends only `Contents/`, `preview.png` and `workshop.txt`. Files such as `.git`, `art/`, `README.md` and `AGENTS.md` are never uploaded.
 
 ## Working with the maintainer
@@ -20,7 +20,7 @@ Guide for AI coding agents working on this repository, whatever the tool or mode
 
 - The folder the game reads is `~/Zomboid/Workshop/JoiasXP`. There is only one copy of the mod: never copy mod files to a second place.
 - **Never make the folder the game reads a symlink.** PZ loads Lua and translations through a symlink but fails to load `media/scripts/*.txt`. When that happens, the XP Pill item silently disappears and the log shows `FileNotFoundException ... joiasxp.txt`. The real folder must be `~/Zomboid/Workshop/JoiasXP`; `~/github/JoiasXP` is a symlink to it.
-- **Do not stay subscribed to the mod on the Workshop while developing.** The downloaded copy (`~/.steam/steam/steamapps/workshop/content/108600/<id>`) has the same mod ID and can be loaded instead of the local one.
+- **Do not stay subscribed to the mod on the Workshop while developing.** The downloaded copy (`~/.steam/steam/steamapps/workshop/content/108600/3858517271`) has the same mod ID and can be loaded instead of the local one.
 - Game log: `~/Zomboid/console.txt`. Check it first when in-game behavior does not match the code.
 - Game install (to look up vanilla items, recipes and Lua): `~/.steam/steam/steamapps/common/ProjectZomboid/projectzomboid/media/`.
 

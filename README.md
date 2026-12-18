@@ -62,7 +62,18 @@ resvg -w 256 art/poster.svg preview.png
 
 - [ ] Test in SP with `-debug`: trade one / several / all, leftovers, worn jewelry, no water, all skills 10.
 - [ ] Test on the dedicated server with two players: the selected jewelry ids (`JXP_TradeAction.itemIds`) reach the server; player B can't take player A's pill; XP sync; Strength/Fitness levels; full inventory; click spam.
-- [ ] After the first upload, add the Workshop `id=` to `workshop.txt` and the server setup to this README.
+- [x] First Workshop upload: item `3858517271`.
+
+## Server setup
+
+In `zomboid.ini` (with the server stopped):
+
+```
+Mods=JewelryForXP
+WorkshopItems=3858517271
+```
+
+Keep any other mods already in both lines, separated by `;`. Sandbox options are under "Jewelry for XP".
 
 ## License
 

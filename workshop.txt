@@ -1,5 +1,6 @@
 version=1
-title=Jewelry for XP (Joias por XP)
+id=3858517271
+title=Jewelry for XP
 description=[h1]Jewelry for XP[/h1]
 description=Trade the jewelry you loot from zombies for XP Pills. Light, vanilla-style, made for Build 42 multiplayer (server-authoritative).
 description=
@@ -15,11 +16,11 @@ description=
 description=[h2]Rules[/h2]
 description=[list]
 description=[*]Only the character who traded can take the pill (bound to the Steam account and the character). Other players can't, and pills are lost when the character dies.
-description=[*]Each pill needs a sip of water, soda or juice (opened). If you have none in your inventory, your character grabs one from a nearby container and puts it back.
+description=[*]Each pill needs a small sip (1 L = 50 pills) of water, soda or juice from any container: bottle, jerry can, pot... If you have none in your inventory, your character grabs one from a nearby container or the floor, drinks and puts it back.
 description=[*]Worn or favorited jewelry is never traded.
 description=[*]If the pill's skill reached level 10 before you take it, another skill is rolled.
 description=[*]Every rule is checked on click: your character tells you right away what is missing.
-description=[*]Built for huge amounts: trades and pills are processed in small batches, so big stacks don't lag the server.
+description=[*]Built for huge amounts: up to 500 jewels or 250 pills per click, processed in small batches, so big stacks don't lag the server.
 description=[*]Small extra chance of zombies carrying jewelry (sandbox, default 2%).
 description=[/list]
 description=
@@ -40,10 +41,10 @@ description=[*][b]Pontos:[/b] pedra preciosa = 3, ouro = 2, prata = 1. Cada pilu
 description=[*][b]Habilidade sorteada:[/b] muito mais chance para as suas habilidades mais baixas. Habilidade no 10 nunca sai.
 description=[*][b]Tomar:[/b] botao direito na pilula (ou selecione varias e "Tomar todas"). Cerca de 3 segundos.
 description=[*]So o personagem que trocou pode tomar a pilula (conta Steam + personagem). Morreu, perdeu.
-description=[*]Cada pilula precisa de um gole de agua, refrigerante ou suco (aberto). Sem bebida no inventario, o personagem pega uma de um recipiente por perto e devolve.
+description=[*]Cada pilula precisa de um golinho (1 L = 50 pilulas) de agua, refrigerante ou suco, de qualquer recipiente: garrafa, galao, panela... Sem bebida no inventario, o personagem pega uma de um recipiente por perto ou do chao, toma e devolve.
 description=[*]Joias vestidas ou favoritadas nao entram na troca.
 description=[*]Tudo e conferido no clique: o personagem avisa na hora o que falta.
-description=[*]Feito para quantidades enormes: troca e pilulas em lotes pequenos, sem travar o servidor.
+description=[*]Feito para quantidades enormes: ate 500 joias ou 250 pilulas por clique, em lotes pequenos, sem travar o servidor.
 description=[/list]
 description=
 description=Somente multiplayer. No solo so funciona com o jogo em -debug, para testar.
