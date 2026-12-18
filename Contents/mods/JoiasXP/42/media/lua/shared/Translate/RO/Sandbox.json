@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Bijuterii pentru XP",
+    "Sandbox_JoiasXP_TradeCost": "Puncte per Pastilă de XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Puncte de bijuterii consumate per pastilă. Piatră prețioasă = 3, aur = 2, argint = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Mod XP pastilă",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP fix",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Procent din nivelul următor",
+    "Sandbox_JoiasXP_PillXPPercent": "Procent din nivelul următor",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Folosit în modul 'Procent din nivelul următor'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP fix",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Folosit în modul 'XP fix'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferință pentru abilități slabe",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Pondere = (10 - nivel) ^ această valoare. 0 = toate abilitățile egale; mai mare = abilitățile cele mai slabe mult mai probabile.",
+    "Sandbox_JoiasXP_BonusSkills": "Abilități bonus",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID-uri de abilități separate prin ; care primesc pondere extra.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplicator bonus",
+    "Sandbox_JoiasXP_ExcludedSkills": "Abilități excluse",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID-uri de abilități separate prin ; care nu ies niciodată (ex. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Bijuterie extra la zombi (la 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Șansa, la 1000, ca fiecare zombi să aibă o bijuterie în plus. 0 = dezactivat."
+}

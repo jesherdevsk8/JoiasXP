@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Perhiasan jadi XP",
+    "Sandbox_JoiasXP_TradeCost": "Poin per Pil XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Poin perhiasan yang dipakai per pil. Permata = 3, emas = 2, perak = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Mode XP pil",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP tetap",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Persentase level berikutnya",
+    "Sandbox_JoiasXP_PillXPPercent": "Persentase level berikutnya",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Dipakai di mode 'Persentase level berikutnya'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP tetap",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Dipakai di mode 'XP tetap'.",
+    "Sandbox_JoiasXP_WeightExponent": "Prioritas skill rendah",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Bobot = (10 - level) ^ nilai ini. 0 = semua skill sama; lebih tinggi = skill terendah jauh lebih mungkin.",
+    "Sandbox_JoiasXP_BonusSkills": "Skill bonus",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID skill dipisah dengan ; yang mendapat bobot tambahan.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Pengali skill bonus",
+    "Sandbox_JoiasXP_ExcludedSkills": "Skill dikecualikan",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID skill dipisah dengan ; yang tidak pernah keluar (mis. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Perhiasan ekstra pada zombie (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Peluang per zombie, dari 1000, membawa satu perhiasan ekstra. 0 = mati."
+}

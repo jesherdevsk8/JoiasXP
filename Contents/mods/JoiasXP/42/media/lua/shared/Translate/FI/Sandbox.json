@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Korut XP:ksi",
+    "Sandbox_JoiasXP_TradeCost": "Pisteitä per XP-pilleri",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Korupisteitä kulutetaan per pilleri. Jalokivi = 3, kulta = 2, hopea = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Pillerin XP-tila",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Kiinteä XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Prosentti seuraavasta tasosta",
+    "Sandbox_JoiasXP_PillXPPercent": "Prosentti seuraavasta tasosta",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Käytetään tilassa 'Prosentti seuraavasta tasosta'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Kiinteä XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Käytetään tilassa 'Kiinteä XP'.",
+    "Sandbox_JoiasXP_WeightExponent": "Matalien taitojen painotus",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Paino = (10 - taso) ^ tämä. 0 = kaikki taidot samanarvoisia; suurempi = matalimmat taidot paljon todennäköisempiä.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonustaidot",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Taitojen ID:t ;-merkillä eroteltuina, jotka saavat lisäpainoa.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Bonustaitojen kerroin",
+    "Sandbox_JoiasXP_ExcludedSkills": "Poissuljetut taidot",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Taitojen ID:t ;-merkillä eroteltuina, joita ei koskaan arvota (esim. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Ylimääräinen koru zombeilla (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Todennäköisyys per zombi, tuhannesosina, että sillä on ylimääräinen koru. 0 = pois päältä."
+}

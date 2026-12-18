@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Joies per XP",
+    "Sandbox_JoiasXP_TradeCost": "Punts per Píndola d'XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Punts de joies gastats per píndola. Gemma = 3, or = 2, plata = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Mode d'XP de la píndola",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP fixa",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Percentatge del següent nivell",
+    "Sandbox_JoiasXP_PillXPPercent": "Percentatge del següent nivell",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "S'usa en el mode 'Percentatge del següent nivell'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP fixa",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "S'usa en el mode 'XP fixa'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferència per habilitats baixes",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Pes = (10 - nivell) ^ aquest valor. 0 = totes les habilitats iguals; més alt = les habilitats més baixes són molt més probables.",
+    "Sandbox_JoiasXP_BonusSkills": "Habilitats amb bonificació",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "IDs d'habilitats separats per ; que reben pes extra.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplicador d'habilitats amb bonificació",
+    "Sandbox_JoiasXP_ExcludedSkills": "Habilitats excloses",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "IDs d'habilitats separats per ; que mai no surten (p. ex. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Joia extra dels zombis (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Probabilitat per zombi, sobre 1000, de portar una joia extra. 0 = desactivat."
+}

@@ -1,0 +1,13 @@
+module Base
+{
+    /* Pilula de XP (JoiasXP): a habilidade fica gravada no modData ao ser trocada */
+    item JXP_XPPill
+    {
+        DisplayCategory = FirstAid,
+        ItemType = base:normal,
+        Weight = 0.05,
+        Icon = PillsCaffeine,
+        StaticModel = CaffeinePills,
+        WorldStaticModel = CaffeinePills,
+    }
+}

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#2c332c"/>
+      <stop offset="1" stop-color="#141814"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f7dc7a"/>
+      <stop offset="0.5" stop-color="#d9a92e"/>
+      <stop offset="1" stop-color="#9c6f12"/>
+    </linearGradient>
+    <linearGradient id="gem" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e9fbff"/>
+      <stop offset="1" stop-color="#7fd3ea"/>
+    </linearGradient>
+    <linearGradient id="capA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7be08a"/>
+      <stop offset="1" stop-color="#2f9a45"/>
+    </linearGradient>
+    <linearGradient id="capB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f4f1e6"/>
+      <stop offset="1" stop-color="#c9c4b0"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+
+  <!-- anel -->
+  <g filter="url(#sh)" transform="translate(150 215)">
+    <ellipse cx="0" cy="30" rx="78" ry="70" fill="none" stroke="url(#gold)" stroke-width="20"/>
+    <ellipse cx="0" cy="30" rx="78" ry="70" fill="none" stroke="#fff3c0" stroke-opacity="0.35" stroke-width="4" transform="translate(-4 -4)"/>
+    <rect x="-26" y="-50" width="52" height="22" rx="6" fill="url(#gold)"/>
+    <polygon points="-34,-72 34,-72 46,-56 0,-8 -46,-56" fill="url(#gem)" stroke="#5bb7d1" stroke-width="2"/>
+    <polygon points="-34,-72 34,-72 46,-56 -46,-56" fill="#ffffff" fill-opacity="0.55"/>
+    <polyline points="-46,-56 -14,-56 0,-8 14,-56 46,-56" fill="none" stroke="#5bb7d1" stroke-width="1.5"/>
+    <polyline points="-14,-56 -6,-72 M 14,-56 6,-72" fill="none" stroke="#5bb7d1" stroke-width="1.5"/>
+  </g>
+
+  <!-- seta -->
+  <g filter="url(#sh)" fill="#e8dcb0">
+    <rect x="240" y="232" width="42" height="18" rx="4"/>
+    <polygon points="278,218 306,241 278,264"/>
+  </g>
+
+  <!-- capsulas -->
+  <g filter="url(#sh)" transform="translate(388 205) rotate(-35)">
+    <rect x="-70" y="-26" width="140" height="52" rx="26" fill="url(#capB)"/>
+    <path d="M0,-26 h44 a26,26 0 0 1 0,52 h-44 z" fill="url(#capA)"/>
+    <rect x="-60" y="-18" width="110" height="9" rx="4.5" fill="#fff" fill-opacity="0.45"/>
+    <text x="-34" y="10" font-family="DejaVu Sans" font-weight="bold" font-size="26" fill="#3b4a3b" text-anchor="middle">XP</text>
+  </g>
+  <g filter="url(#sh)" transform="translate(372 292) rotate(20)">
+    <rect x="-58" y="-22" width="116" height="44" rx="22" fill="url(#capB)"/>
+    <path d="M0,-22 h36 a22,22 0 0 1 0,44 h-36 z" fill="url(#capA)"/>
+    <rect x="-50" y="-15" width="92" height="7" rx="3.5" fill="#fff" fill-opacity="0.45"/>
+    <text x="-28" y="8" font-family="DejaVu Sans" font-weight="bold" font-size="21" fill="#3b4a3b" text-anchor="middle">XP</text>
+  </g>
+
+  <!-- titulo -->
+  <text x="256" y="440" font-family="DejaVu Sans" font-weight="bold" font-size="40" fill="#000" fill-opacity="0.5" text-anchor="middle" letter-spacing="2">JEWELRY FOR XP</text>
+  <text x="256" y="437" font-family="DejaVu Sans" font-weight="bold" font-size="40" fill="#f1e6c4" text-anchor="middle" letter-spacing="2">JEWELRY FOR XP</text>
+  <text x="256" y="480" font-family="DejaVu Sans" font-size="19" fill="#c9b98a" text-anchor="middle">Build 42  -  Multiplayer</text>
+</svg>

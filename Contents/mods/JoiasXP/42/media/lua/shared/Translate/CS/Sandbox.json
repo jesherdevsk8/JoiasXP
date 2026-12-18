@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Šperky za XP",
+    "Sandbox_JoiasXP_TradeCost": "Body za XP pilulku",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Body šperků utracené za pilulku. Drahokam = 3, zlato = 2, stříbro = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Režim XP pilulky",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Pevné XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Procento další úrovně",
+    "Sandbox_JoiasXP_PillXPPercent": "Procento další úrovně",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Použito v režimu 'Procento další úrovně'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Pevné XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Použito v režimu 'Pevné XP'.",
+    "Sandbox_JoiasXP_WeightExponent": "Upřednostnění slabých dovedností",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Váha = (10 - úroveň) ^ tato hodnota. 0 = všechny dovednosti stejně; vyšší = nejslabší dovednosti mnohem pravděpodobnější.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonusové dovednosti",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID dovedností oddělená ; která dostanou vyšší váhu.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Násobič bonusových dovedností",
+    "Sandbox_JoiasXP_ExcludedSkills": "Vyloučené dovednosti",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID dovedností oddělená ; která nikdy nepadnou (např. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Extra šperk ze zombií (na 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Šance na zombii, z 1000, že ponese extra šperk. 0 = vypnuto."
+}

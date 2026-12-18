@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Sieraden voor XP",
+    "Sandbox_JoiasXP_TradeCost": "Punten per XP-pil",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Sieraadpunten per pil. Edelsteen = 3, goud = 2, zilver = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "XP-modus van de pil",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Vaste XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Percentage van volgend niveau",
+    "Sandbox_JoiasXP_PillXPPercent": "Percentage van volgend niveau",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Gebruikt in modus 'Percentage van volgend niveau'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Vaste XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Gebruikt in modus 'Vaste XP'.",
+    "Sandbox_JoiasXP_WeightExponent": "Voorkeur voor lage vaardigheden",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Gewicht = (10 - niveau) ^ deze waarde. 0 = alle vaardigheden gelijk; hoger = laagste vaardigheden veel waarschijnlijker.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonusvaardigheden",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Vaardigheid-ID's gescheiden door ; die extra gewicht krijgen.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Vermenigvuldiger bonusvaardigheden",
+    "Sandbox_JoiasXP_ExcludedSkills": "Uitgesloten vaardigheden",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Vaardigheid-ID's gescheiden door ; die nooit vallen (bijv. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Extra sieraad bij zombies (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Kans per zombie, op 1000, op een extra sieraad. 0 = uit."
+}

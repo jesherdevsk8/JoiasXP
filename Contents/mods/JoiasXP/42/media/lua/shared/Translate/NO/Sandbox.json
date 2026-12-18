@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Smykker for XP",
+    "Sandbox_JoiasXP_TradeCost": "Poeng per XP-pille",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Smykkepoeng brukt per pille. Edelsten = 3, gull = 2, sølv = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "XP-modus for pille",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Fast XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Prosent av neste nivå",
+    "Sandbox_JoiasXP_PillXPPercent": "Prosent av neste nivå",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Brukes i modusen 'Prosent av neste nivå'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Fast XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Brukes i modusen 'Fast XP'.",
+    "Sandbox_JoiasXP_WeightExponent": "Vekting mot lave egenskaper",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Vekt = (10 - nivå) ^ denne verdien. 0 = alle egenskaper like; høyere = laveste egenskaper mye mer sannsynlige.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonusegenskaper",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Egenskaps-ID-er skilt med ; som får ekstra vekt.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Bonusmultiplikator",
+    "Sandbox_JoiasXP_ExcludedSkills": "Utelukkede egenskaper",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Egenskaps-ID-er skilt med ; som aldri trekkes (f.eks. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Ekstra smykke fra zombier (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Sjanse per zombie, av 1000, for å bære et ekstra smykke. 0 = av."
+}

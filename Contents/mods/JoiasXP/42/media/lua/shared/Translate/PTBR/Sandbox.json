@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Joias por XP",
+    "Sandbox_JoiasXP_TradeCost": "Pontos por Pílula de XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Pontos de joia gastos por pílula. Pedra preciosa = 3, ouro = 2, prata = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Modo de XP da pílula",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP fixa",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Porcentagem do próximo nível",
+    "Sandbox_JoiasXP_PillXPPercent": "Porcentagem do próximo nível",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Usado no modo 'Porcentagem do próximo nível'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP fixa",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Usado no modo 'XP fixa'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferência por habilidades baixas",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Peso = (10 - nível) ^ este valor. 0 = todas iguais; maior = habilidades mais baixas saem muito mais.",
+    "Sandbox_JoiasXP_BonusSkills": "Habilidades com bônus",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "IDs das habilidades separados por ; que ganham peso extra.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplicador do bônus",
+    "Sandbox_JoiasXP_ExcludedSkills": "Habilidades excluídas",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "IDs das habilidades separados por ; que nunca saem (ex.: Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Joia extra nos zumbis (em 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Chance, em 1000, de cada zumbi carregar uma joia extra. 0 = desligado."
+}

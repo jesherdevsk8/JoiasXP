@@ -1,0 +1,46 @@
+VERSION = 1,
+
+option JoiasXP.TradeCost = {
+	type = integer, min = 1, max = 100, default = 1,
+	page = JoiasXP, translation = JoiasXP_TradeCost,
+}
+
+option JoiasXP.PillXPMode = {
+	type = enum, numValues = 2, default = 2,
+	page = JoiasXP, translation = JoiasXP_PillXPMode,
+}
+
+option JoiasXP.PillXPPercent = {
+	type = integer, min = 1, max = 100, default = 10,
+	page = JoiasXP, translation = JoiasXP_PillXPPercent,
+}
+
+option JoiasXP.PillXPFixed = {
+	type = integer, min = 1, max = 100000, default = 150,
+	page = JoiasXP, translation = JoiasXP_PillXPFixed,
+}
+
+option JoiasXP.WeightExponent = {
+	type = double, min = 0.0, max = 5.0, default = 2.0,
+	page = JoiasXP, translation = JoiasXP_WeightExponent,
+}
+
+option JoiasXP.BonusSkills = {
+	type = string, default = Sprinting;Lightfoot;Nimble;Sneak;Fitness;Strength;Glassmaking,
+	page = JoiasXP, translation = JoiasXP_BonusSkills,
+}
+
+option JoiasXP.BonusMultiplier = {
+	type = double, min = 1.0, max = 10.0, default = 2.0,
+	page = JoiasXP, translation = JoiasXP_BonusMultiplier,
+}
+
+option JoiasXP.ExcludedSkills = {
+	type = string, default = ,
+	page = JoiasXP, translation = JoiasXP_ExcludedSkills,
+}
+
+option JoiasXP.ZombieDropChance = {
+	type = integer, min = 0, max = 1000, default = 20,
+	page = JoiasXP, translation = JoiasXP_ZombieDropChance,
+}

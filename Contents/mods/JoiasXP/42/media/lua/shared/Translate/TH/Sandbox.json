@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "เครื่องประดับแลก XP",
+    "Sandbox_JoiasXP_TradeCost": "แต้มต่อยา XP หนึ่งเม็ด",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "แต้มเครื่องประดับที่ใช้ต่อยาหนึ่งเม็ด อัญมณี = 3, ทอง = 2, เงิน = 1",
+    "Sandbox_JoiasXP_PillXPMode": "โหมด XP ของยา",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP คงที่",
+    "Sandbox_JoiasXP_PillXPMode_option2": "เปอร์เซ็นต์ของระดับถัดไป",
+    "Sandbox_JoiasXP_PillXPPercent": "เปอร์เซ็นต์ของระดับถัดไป",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "ใช้ในโหมด 'เปอร์เซ็นต์ของระดับถัดไป'",
+    "Sandbox_JoiasXP_PillXPFixed": "XP คงที่",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "ใช้ในโหมด 'XP คงที่'",
+    "Sandbox_JoiasXP_WeightExponent": "เน้นทักษะต่ำ",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "น้ำหนัก = (10 - ระดับ) ^ ค่านี้ 0 = ทุกทักษะเท่ากัน; สูงขึ้น = ทักษะต่ำสุดมีโอกาสมากขึ้นมาก",
+    "Sandbox_JoiasXP_BonusSkills": "ทักษะโบนัส",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID ทักษะคั่นด้วย ; ที่ได้น้ำหนักเพิ่ม",
+    "Sandbox_JoiasXP_BonusMultiplier": "ตัวคูณโบนัส",
+    "Sandbox_JoiasXP_ExcludedSkills": "ทักษะที่ยกเว้น",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID ทักษะคั่นด้วย ; ที่จะไม่ออกเลย (เช่น Strength;Fitness)",
+    "Sandbox_JoiasXP_ZombieDropChance": "เครื่องประดับพิเศษจากซอมบี้ (ต่อ 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "โอกาสต่อซอมบี้หนึ่งตัว จาก 1000 ที่จะพกเครื่องประดับเพิ่มหนึ่งชิ้น 0 = ปิด"
+}

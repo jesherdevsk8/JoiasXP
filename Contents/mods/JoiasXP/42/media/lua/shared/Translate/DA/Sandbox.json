@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Smykker for XP",
+    "Sandbox_JoiasXP_TradeCost": "Point pr. XP-pille",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Smykkepoint brugt pr. pille. Ædelsten = 3, guld = 2, sølv = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Pillens XP-tilstand",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Fast XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Procent af næste niveau",
+    "Sandbox_JoiasXP_PillXPPercent": "Procent af næste niveau",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Bruges i tilstanden 'Procent af næste niveau'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Fast XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Bruges i tilstanden 'Fast XP'.",
+    "Sandbox_JoiasXP_WeightExponent": "Favorisering af lave færdigheder",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Vægt = (10 - niveau) ^ denne værdi. 0 = alle færdigheder lige; højere = de laveste færdigheder meget mere sandsynlige.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonusfærdigheder",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Færdigheds-ID'er adskilt af ; der får ekstra vægt.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplikator for bonusfærdigheder",
+    "Sandbox_JoiasXP_ExcludedSkills": "Udelukkede færdigheder",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Færdigheds-ID'er adskilt af ; der aldrig trækkes (f.eks. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Ekstra smykke fra zombier (pr. 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Chance pr. zombie, ud af 1000, for at bære et ekstra smykke. 0 = fra."
+}

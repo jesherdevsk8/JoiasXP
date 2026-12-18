@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "珠宝换经验",
+    "Sandbox_JoiasXP_TradeCost": "每颗经验药丸所需点数",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "每颗药丸消耗的珠宝点数. 宝石 = 3, 金 = 2, 银 = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "药丸经验模式",
+    "Sandbox_JoiasXP_PillXPMode_option1": "固定经验值",
+    "Sandbox_JoiasXP_PillXPMode_option2": "下一级所需经验百分比",
+    "Sandbox_JoiasXP_PillXPPercent": "下一级所需经验百分比",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "用于“下一级所需经验百分比”模式.",
+    "Sandbox_JoiasXP_PillXPFixed": "固定经验值",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "用于“固定经验值”模式.",
+    "Sandbox_JoiasXP_WeightExponent": "低等级技能偏向",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "权重 = (10 - 等级) ^ 此值. 0 = 所有技能概率相同; 越高 = 最低的技能概率越大.",
+    "Sandbox_JoiasXP_BonusSkills": "加成技能",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "以 ; 分隔的技能ID, 获得额外权重.",
+    "Sandbox_JoiasXP_BonusMultiplier": "加成技能倍率",
+    "Sandbox_JoiasXP_ExcludedSkills": "排除的技能",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "以 ; 分隔的技能ID, 永远不会抽中 (例如 Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "额外珠宝掉落 (每1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "每个丧尸携带一件额外珠宝的几率 (满分1000). 0 = 关闭."
+}

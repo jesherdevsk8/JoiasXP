@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Прикраси за ОД",
+    "Sandbox_JoiasXP_TradeCost": "Очок за пігулку ОД",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Очки прикрас, що витрачаються на одну пігулку. Коштовний камінь = 3, золото = 2, срібло = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Режим ОД пігулки",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Фіксовані ОД",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Відсоток до наступного рівня",
+    "Sandbox_JoiasXP_PillXPPercent": "Відсоток до наступного рівня",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Використовується в режимі «Відсоток до наступного рівня».",
+    "Sandbox_JoiasXP_PillXPFixed": "Фіксовані ОД",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Використовується в режимі «Фіксовані ОД».",
+    "Sandbox_JoiasXP_WeightExponent": "Пріоритет слабких навичок",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Вага = (10 - рівень) ^ це значення. 0 = усі навички рівні; більше = найнижчі навички випадають значно частіше.",
+    "Sandbox_JoiasXP_BonusSkills": "Бонусні навички",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID навичок через ;, які отримують додаткову вагу.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Множник бонусу",
+    "Sandbox_JoiasXP_ExcludedSkills": "Виключені навички",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID навичок через ;, які ніколи не випадають (напр. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Додаткова прикраса в зомбі (на 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Шанс із 1000, що зомбі має при собі додаткову прикрасу. 0 = вимк."
+}

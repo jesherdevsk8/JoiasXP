@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Украшения за опыт",
+    "Sandbox_JoiasXP_TradeCost": "Очков за таблетку опыта",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Очки украшений, расходуемые на одну таблетку. Драгоценный камень = 3, золото = 2, серебро = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Режим опыта таблетки",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Фиксированный опыт",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Процент до следующего уровня",
+    "Sandbox_JoiasXP_PillXPPercent": "Процент до следующего уровня",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Используется в режиме «Процент до следующего уровня».",
+    "Sandbox_JoiasXP_PillXPFixed": "Фиксированный опыт",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Используется в режиме «Фиксированный опыт».",
+    "Sandbox_JoiasXP_WeightExponent": "Приоритет слабых навыков",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Вес = (10 - уровень) ^ это значение. 0 = все навыки равны; больше = низкие навыки выпадают гораздо чаще.",
+    "Sandbox_JoiasXP_BonusSkills": "Бонусные навыки",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID навыков через ;, получающие дополнительный вес.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Множитель бонуса",
+    "Sandbox_JoiasXP_ExcludedSkills": "Исключённые навыки",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID навыков через ;, которые никогда не выпадают (напр. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Доп. украшение у зомби (на 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Шанс из 1000, что зомби несёт дополнительное украшение. 0 = выкл."
+}

@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "TP için Mücevher",
+    "Sandbox_JoiasXP_TradeCost": "TP Hapı başına puan",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Hap başına harcanan mücevher puanı. Değerli taş = 3, altın = 2, gümüş = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Hap TP modu",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Sabit TP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Sonraki seviyenin yüzdesi",
+    "Sandbox_JoiasXP_PillXPPercent": "Sonraki seviyenin yüzdesi",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "'Sonraki seviyenin yüzdesi' modunda kullanılır.",
+    "Sandbox_JoiasXP_PillXPFixed": "Sabit TP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "'Sabit TP' modunda kullanılır.",
+    "Sandbox_JoiasXP_WeightExponent": "Düşük beceri önceliği",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Ağırlık = (10 - seviye) ^ bu değer. 0 = tüm beceriler eşit; daha yüksek = en düşük beceriler çok daha olası.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonus beceriler",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Ekstra ağırlık alan, ; ile ayrılmış beceri ID'leri.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Bonus beceri çarpanı",
+    "Sandbox_JoiasXP_ExcludedSkills": "Hariç tutulan beceriler",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Asla çıkmayan, ; ile ayrılmış beceri ID'leri (örn. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Zombilerden ekstra mücevher (1000'de)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Her zombinin ekstra bir mücevher taşıma şansı, 1000 üzerinden. 0 = kapalı."
+}

@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "宝飾品でXP",
+    "Sandbox_JoiasXP_TradeCost": "XP錠剤1個あたりのポイント",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "錠剤1個に使う宝飾品ポイント。宝石 = 3、金 = 2、銀 = 1。",
+    "Sandbox_JoiasXP_PillXPMode": "錠剤のXPモード",
+    "Sandbox_JoiasXP_PillXPMode_option1": "固定XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "次のレベルの割合",
+    "Sandbox_JoiasXP_PillXPPercent": "次のレベルの割合",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "「次のレベルの割合」モードで使用。",
+    "Sandbox_JoiasXP_PillXPFixed": "固定XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "「固定XP」モードで使用。",
+    "Sandbox_JoiasXP_WeightExponent": "低スキル優先度",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "重み = (10 - レベル) ^ この値。0 = 全スキル均等。高いほど低いスキルが出やすくなります。",
+    "Sandbox_JoiasXP_BonusSkills": "ボーナススキル",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "重みを追加するスキルIDを ; で区切って指定。",
+    "Sandbox_JoiasXP_BonusMultiplier": "ボーナススキル倍率",
+    "Sandbox_JoiasXP_ExcludedSkills": "除外スキル",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "出ないスキルのIDを ; で区切って指定 (例: Strength;Fitness)。",
+    "Sandbox_JoiasXP_ZombieDropChance": "ゾンビの追加宝飾品 (1000分率)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "ゾンビが宝飾品を1つ余分に持つ確率 (1000分率)。0 = オフ。"
+}

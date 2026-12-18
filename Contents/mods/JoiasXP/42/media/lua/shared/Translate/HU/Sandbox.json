@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Ékszert Tp-ért",
+    "Sandbox_JoiasXP_TradeCost": "Pont Tp-tablettánként",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Tablettánként elköltött ékszerpont. Drágakő = 3, arany = 2, ezüst = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Tabletta Tp módja",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Fix Tp",
+    "Sandbox_JoiasXP_PillXPMode_option2": "A következő szint százaléka",
+    "Sandbox_JoiasXP_PillXPPercent": "A következő szint százaléka",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "'A következő szint százaléka' módban használatos.",
+    "Sandbox_JoiasXP_PillXPFixed": "Fix Tp",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "'Fix Tp' módban használatos.",
+    "Sandbox_JoiasXP_WeightExponent": "Alacsony készségek előnyben",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Súly = (10 - szint) ^ ez az érték. 0 = minden készség egyenlő; nagyobb = a legalacsonyabb készségek sokkal valószínűbbek.",
+    "Sandbox_JoiasXP_BonusSkills": "Bónusz készségek",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": ";-vel elválasztott készség-azonosítók, amelyek extra súlyt kapnak.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Bónusz készségek szorzója",
+    "Sandbox_JoiasXP_ExcludedSkills": "Kizárt készségek",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": ";-vel elválasztott készség-azonosítók, amelyek soha nem jönnek ki (pl. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Extra ékszer zombiknál (ezrelék)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Esély zombinként, ezerből, hogy egy extra ékszer legyen nála. 0 = kikapcsolva."
+}

@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Gioielli per XP",
+    "Sandbox_JoiasXP_TradeCost": "Punti per pillola XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Punti gioiello spesi per pillola. Gemma = 3, oro = 2, argento = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Modalità XP della pillola",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP fissi",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Percentuale del livello successivo",
+    "Sandbox_JoiasXP_PillXPPercent": "Percentuale del livello successivo",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Usato in modalità 'Percentuale del livello successivo'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP fissi",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Usato in modalità 'XP fissi'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferenza per abilità basse",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Peso = (10 - livello) ^ questo valore. 0 = tutte uguali; più alto = le abilità più basse escono molto più spesso.",
+    "Sandbox_JoiasXP_BonusSkills": "Abilità bonus",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID delle abilità separati da ; che ricevono peso extra.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Moltiplicatore abilità bonus",
+    "Sandbox_JoiasXP_ExcludedSkills": "Abilità escluse",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID delle abilità separati da ; che non escono mai (es. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Gioiello extra sugli zombi (su 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Probabilità per zombi, su 1000, di portare un gioiello extra. 0 = disattivato."
+}

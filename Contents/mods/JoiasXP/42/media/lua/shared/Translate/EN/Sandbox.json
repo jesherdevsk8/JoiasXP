@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Jewelry for XP",
+    "Sandbox_JoiasXP_TradeCost": "Points per XP Pill",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Jewelry points spent per pill. Gem = 3, gold = 2, silver = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Pill XP mode",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Fixed XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Percent of next level",
+    "Sandbox_JoiasXP_PillXPPercent": "Percent of next level",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Used in 'Percent of next level' mode.",
+    "Sandbox_JoiasXP_PillXPFixed": "Fixed XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Used in 'Fixed XP' mode.",
+    "Sandbox_JoiasXP_WeightExponent": "Low-skill bias",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Weight = (10 - level) ^ this. 0 = all skills equal; higher = lowest skills much more likely.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonus skills",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Skill IDs separated by ; that get extra weight.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Bonus skill multiplier",
+    "Sandbox_JoiasXP_ExcludedSkills": "Excluded skills",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Skill IDs separated by ; that never drop (e.g. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Extra jewelry drop (per 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Chance per zombie, out of 1000, of carrying an extra piece of jewelry. 0 = off."
+}

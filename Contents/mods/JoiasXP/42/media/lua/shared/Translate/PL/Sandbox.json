@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Biżuteria za PD",
+    "Sandbox_JoiasXP_TradeCost": "Punkty za tabletkę PD",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Punkty biżuterii wydawane na tabletkę. Kamień szlachetny = 3, złoto = 2, srebro = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Tryb PD tabletki",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Stałe PD",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Procent następnego poziomu",
+    "Sandbox_JoiasXP_PillXPPercent": "Procent następnego poziomu",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Używane w trybie 'Procent następnego poziomu'.",
+    "Sandbox_JoiasXP_PillXPFixed": "Stałe PD",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Używane w trybie 'Stałe PD'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferencja niskich umiejętności",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Waga = (10 - poziom) ^ ta wartość. 0 = wszystkie równe; wyżej = najniższe umiejętności znacznie bardziej prawdopodobne.",
+    "Sandbox_JoiasXP_BonusSkills": "Umiejętności z premią",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID umiejętności oddzielone ; które otrzymują dodatkową wagę.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Mnożnik premii",
+    "Sandbox_JoiasXP_ExcludedSkills": "Wykluczone umiejętności",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID umiejętności oddzielone ; które nigdy nie wypadają (np. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Dodatkowa biżuteria od zombie (na 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Szansa na 1000, że zombie ma przy sobie dodatkową sztukę biżuterii. 0 = wył."
+}

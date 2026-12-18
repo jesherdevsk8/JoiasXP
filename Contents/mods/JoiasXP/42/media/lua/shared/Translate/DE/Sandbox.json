@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Schmuck gegen EP",
+    "Sandbox_JoiasXP_TradeCost": "Punkte pro EP-Pille",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Schmuckpunkte pro Pille. Edelstein = 3, Gold = 2, Silber = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "EP-Modus der Pille",
+    "Sandbox_JoiasXP_PillXPMode_option1": "Feste EP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Prozent der nächsten Stufe",
+    "Sandbox_JoiasXP_PillXPPercent": "Prozent der nächsten Stufe",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Wird im Modus 'Prozent der nächsten Stufe' verwendet.",
+    "Sandbox_JoiasXP_PillXPFixed": "Feste EP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Wird im Modus 'Feste EP' verwendet.",
+    "Sandbox_JoiasXP_WeightExponent": "Bevorzugung niedriger Fertigkeiten",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Gewicht = (10 - Stufe) ^ dieser Wert. 0 = alle Fertigkeiten gleich; höher = niedrigste Fertigkeiten viel wahrscheinlicher.",
+    "Sandbox_JoiasXP_BonusSkills": "Bonus-Fertigkeiten",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "Fertigkeits-IDs getrennt durch ;, die mehr Gewicht erhalten.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplikator für Bonus-Fertigkeiten",
+    "Sandbox_JoiasXP_ExcludedSkills": "Ausgeschlossene Fertigkeiten",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "Fertigkeits-IDs getrennt durch ;, die nie gezogen werden (z.B. Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Zusätzlicher Schmuck von Zombies (pro 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Chance pro Zombie, von 1000, ein zusätzliches Schmuckstück zu tragen. 0 = aus."
+}

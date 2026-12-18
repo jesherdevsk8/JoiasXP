@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Bijoux contre EXP",
+    "Sandbox_JoiasXP_TradeCost": "Points par pilule d'EXP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Points de bijoux dépensés par pilule. Pierre précieuse = 3, or = 2, argent = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Mode d'EXP de la pilule",
+    "Sandbox_JoiasXP_PillXPMode_option1": "EXP fixe",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Pourcentage du niveau suivant",
+    "Sandbox_JoiasXP_PillXPPercent": "Pourcentage du niveau suivant",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Utilisé en mode 'Pourcentage du niveau suivant'.",
+    "Sandbox_JoiasXP_PillXPFixed": "EXP fixe",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Utilisé en mode 'EXP fixe'.",
+    "Sandbox_JoiasXP_WeightExponent": "Priorité aux compétences faibles",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Poids = (10 - niveau) ^ cette valeur. 0 = toutes égales ; plus haut = les compétences les plus faibles sortent beaucoup plus.",
+    "Sandbox_JoiasXP_BonusSkills": "Compétences bonus",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "ID de compétences séparés par ; qui reçoivent un poids supplémentaire.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplicateur des compétences bonus",
+    "Sandbox_JoiasXP_ExcludedSkills": "Compétences exclues",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "ID de compétences séparés par ; qui ne sortent jamais (ex. : Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Bijou supplémentaire sur les zombies (sur 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Chance par zombie, sur 1000, de porter un bijou supplémentaire. 0 = désactivé."
+}

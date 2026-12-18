@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "장신구로 XP",
+    "Sandbox_JoiasXP_TradeCost": "XP 알약당 점수",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "알약 1개에 쓰이는 장신구 점수. 보석 = 3, 금 = 2, 은 = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "알약 XP 방식",
+    "Sandbox_JoiasXP_PillXPMode_option1": "고정 XP",
+    "Sandbox_JoiasXP_PillXPMode_option2": "다음 단계의 비율",
+    "Sandbox_JoiasXP_PillXPPercent": "다음 단계의 비율",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "'다음 단계의 비율' 방식에서 사용.",
+    "Sandbox_JoiasXP_PillXPFixed": "고정 XP",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "'고정 XP' 방식에서 사용.",
+    "Sandbox_JoiasXP_WeightExponent": "낮은 기술 우선도",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "가중치 = (10 - 단계) ^ 이 값. 0 = 모든 기술 동일; 높을수록 가장 낮은 기술이 훨씬 잘 나옴.",
+    "Sandbox_JoiasXP_BonusSkills": "보너스 기술",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "추가 가중치를 받을 기술 ID를 ; 로 구분.",
+    "Sandbox_JoiasXP_BonusMultiplier": "보너스 기술 배율",
+    "Sandbox_JoiasXP_ExcludedSkills": "제외 기술",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "절대 나오지 않을 기술 ID를 ; 로 구분 (예: Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "좀비 추가 장신구 (1000분율)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "좀비가 장신구를 하나 더 가지고 있을 확률 (1000분율). 0 = 끔."
+}

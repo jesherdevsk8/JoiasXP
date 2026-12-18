@@ -1,0 +1,21 @@
+{
+    "Sandbox_JoiasXP": "Joyas por XP",
+    "Sandbox_JoiasXP_TradeCost": "Puntos por Pastilla de XP",
+    "Sandbox_JoiasXP_TradeCost_tooltip": "Puntos de joya gastados por pastilla. Gema = 3, oro = 2, plata = 1.",
+    "Sandbox_JoiasXP_PillXPMode": "Modo de XP de la pastilla",
+    "Sandbox_JoiasXP_PillXPMode_option1": "XP fija",
+    "Sandbox_JoiasXP_PillXPMode_option2": "Porcentaje del siguiente nivel",
+    "Sandbox_JoiasXP_PillXPPercent": "Porcentaje del siguiente nivel",
+    "Sandbox_JoiasXP_PillXPPercent_tooltip": "Se usa en el modo 'Porcentaje del siguiente nivel'.",
+    "Sandbox_JoiasXP_PillXPFixed": "XP fija",
+    "Sandbox_JoiasXP_PillXPFixed_tooltip": "Se usa en el modo 'XP fija'.",
+    "Sandbox_JoiasXP_WeightExponent": "Preferencia por habilidades bajas",
+    "Sandbox_JoiasXP_WeightExponent_tooltip": "Peso = (10 - nivel) ^ este valor. 0 = todas iguales; mayor = las habilidades más bajas salen mucho más.",
+    "Sandbox_JoiasXP_BonusSkills": "Habilidades con bono",
+    "Sandbox_JoiasXP_BonusSkills_tooltip": "IDs de habilidades separados por ; que reciben peso extra.",
+    "Sandbox_JoiasXP_BonusMultiplier": "Multiplicador de habilidades con bono",
+    "Sandbox_JoiasXP_ExcludedSkills": "Habilidades excluidas",
+    "Sandbox_JoiasXP_ExcludedSkills_tooltip": "IDs de habilidades separados por ; que nunca salen (ej.: Strength;Fitness).",
+    "Sandbox_JoiasXP_ZombieDropChance": "Joya extra en zombis (por 1000)",
+    "Sandbox_JoiasXP_ZombieDropChance_tooltip": "Probabilidad por zombi, de 1000, de llevar una joya extra. 0 = desactivado."
+}
