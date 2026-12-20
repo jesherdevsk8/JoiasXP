@@ -54,7 +54,8 @@ Guide for AI coding agents working on this repository, whatever the tool or mode
 
 | File | Role |
 |---|---|
-| `42/media/scripts/JoiasXP.txt` | Item `Base.JXP_XPPill` |
+| `42/media/scripts/JoiasXP.txt` | Item `Base.JXP_XPPill` (no 3D model: the icon is also drawn on the floor) |
+| `42/media/textures/Item_JXP_XPPill.png` | XP Pill icon, 32x32 (`Icon = JXP_XPPill`) |
 | `42/media/sandbox-options.txt` | Sandbox options (`JoiasXP.*`): points per pill, XP mode/amount, low-skill bias, bonus/excluded skills, extra drop |
 | `42/media/lua/shared/JoiasXP_Shared.lua` | Rules shared by client and server: jewelry points, skill roll, ownership, character ID, batching limits, message codes |
 | `42/media/lua/shared/TimedActions/JXP_Actions.lua` | Trade and take-pill timed actions. `complete()` runs on the server in MP and locally in SP |

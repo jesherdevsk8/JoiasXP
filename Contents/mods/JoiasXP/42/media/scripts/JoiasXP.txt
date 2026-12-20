@@ -6,8 +6,7 @@ module Base
         DisplayCategory = FirstAid,
         ItemType = base:normal,
         Weight = 0.05,
-        Icon = PillsCaffeine,
-        StaticModel = CaffeinePills,
-        WorldStaticModel = CaffeinePills,
+        /* Sem modelo 3D: no chao o jogo desenha o proprio icone deitado */
+        Icon = JXP_XPPill,
     }
 }

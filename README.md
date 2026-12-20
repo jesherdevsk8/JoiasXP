@@ -39,6 +39,7 @@ JoiasXP/
         └── media/
             ├── sandbox-options.txt
             ├── scripts/JoiasXP.txt                 # XP Pill item
+            ├── textures/Item_JXP_XPPill.png        # XP Pill icon (32x32)
             └── lua/
                 ├── shared/JoiasXP_Shared.lua        # rules (client + server)
                 ├── shared/TimedActions/JXP_Actions.lua  # trade / pill bars, complete() on server
@@ -57,6 +58,8 @@ resvg -w 512 art/poster.svg Contents/mods/JoiasXP/poster.png
 resvg -w 512 art/poster.svg Contents/mods/JoiasXP/42/poster.png
 resvg -w 256 art/poster.svg preview.png
 ```
+
+The XP Pill icon, `Contents/mods/JoiasXP/42/media/textures/Item_JXP_XPPill.png`, is edited directly: 32x32 RGBA pixel art with a transparent background. The item has no 3D model, so the game also draws this icon on the floor.
 
 ## To do before release
 
