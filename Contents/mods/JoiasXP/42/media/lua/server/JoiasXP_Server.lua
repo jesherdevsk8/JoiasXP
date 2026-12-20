@@ -66,6 +66,28 @@ function JXP_Server.trade(player, itemIds)
     sendResult(player, "trade_ok", { pills = added:size(), spent = #pay })
 end
 
+-- Mesma regra do IsoGameCharacter.autoDrink(): no servidor vale a opcao do jogador,
+-- e o jogo so bebe sozinho de agua pura (isWaterOnlySource).
+local function gameQuenches(player, drink)
+    local on
+    if isServer() then on = player.getAutoDrink ~= nil and player:getAutoDrink()
+    else on = getCore():getOptionAutoDrink() end
+    if not on then return false end
+    local ok, water = pcall(function() return drink:isWaterOnlySource() end)
+    return ok and water
+end
+
+-- Se o auto-beber do jogo nao cuida dessa bebida, o gole mata a sede (DrinkFluid recebe fracao, nao litros).
+local function sip(player, drink)
+    local before = JXP.drinkAmount(drink)
+    if before > 0 and not gameQuenches(player, drink) then
+        pcall(function() player:DrinkFluid(drink, math.min(1, JXP.WATER_SIP / before)) end)
+    end
+    if JXP.drinkAmount(drink) > before - JXP.WATER_SIP / 2 then
+        drink:getFluidContainer():removeFluid(JXP.WATER_SIP, false)
+    end
+end
+
 function JXP_Server.usePills(player, itemIds)
     if not player or not JXP.isEnabled() then return end
     local found = JXP.itemsFromIds(player, JXP.sanitizeIds(itemIds, JXP.PILL_BATCH))
@@ -93,7 +115,7 @@ function JXP_Server.usePills(player, itemIds)
             end
             if not perk then firstError = firstError or "all_max"; break end
 
-            drink:getFluidContainer():removeFluid(JXP.WATER_SIP, false)
+            sip(player, drink)
             touched[drink] = true
             local before = xp:getXP(perk) or 0
             addXpNoMultiplier(player, perk, JXP.pillXP(perk, player:getPerkLevel(perk)))
