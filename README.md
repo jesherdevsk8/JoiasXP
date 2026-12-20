@@ -18,7 +18,7 @@ Mod for **Project Zomboid Build 42**: trade jewelry looted from zombies for XP P
 
 Languages: every language that ships with the game.
 
-Current version: **1.0.0** - see [CHANGELOG.md](CHANGELOG.md).
+Current version: **1.1.0** - see [CHANGELOG.md](CHANGELOG.md).
 
 ## Repository layout
 

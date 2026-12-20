@@ -5,9 +5,20 @@ Update `version`/`modversion` in both `mod.info` files on every release.
 
 ## Planned
 
-- Own XP Pill icon (currently the vanilla Caffeine Pills icon and model, so both look alike in the inventory). Draw it in `art/` as SVG, export a 32x32 `media/textures/Item_JXP_XPPill.png` and point `Icon` in `scripts/JoiasXP.txt` to it.
 - Trade more valuables (next MINOR release): loose gems (`Base.Amethyst`, `Diamond`, `Emerald`, `Ruby`, `Sapphire`), gold and silver coins (`GoldCoin`, `SilverCoin`), gold and silver bars (`GoldBar`, `SmallGoldBar`, `SilverBar`, `SmallSilverBar`) and gold watches (`WristWatch_Left_ClassicGold`, `WristWatch_Right_ClassicGold`). Today `JXP.jewelValueOfType` only counts items whose name starts with a jewelry prefix (`Ring_`, `Necklace`, ...). Decide the points for each, and update the texts that say "gem = 3, gold = 2, silver = 1".
 - Max level from pills (next MINOR release): sandbox option, default 7. A skill at or above it gets no XP from pills and is left out of the roll (like level 10 today), so the last levels only come from playing. Add the option text to every language.
+
+## 1.1.0 - 2026-12-19
+
+### Added
+
+- Own XP Pill icon: a green and white "XP" capsule, in the inventory and on the floor (it replaces the vanilla Caffeine Pills icon and bottle model).
+- Each pill's sip is drunk the vanilla way at the end of the bar: it quenches a little thirst (0.01 per pill with water, like vanilla's 0.5 per liter) and applies the drink's effects. With auto-drink on and plain water, the game already handles thirst, so that sip only uses up the water, as before; soda and juice still quench thirst.
+
+### Changed
+
+- With nothing to drink in the inventory or nearby, the "Take pill" option is greyed out with the reason in its tooltip, like vanilla options.
+- If the drink is gone when the pill bar starts (for example, the borrowed bottle was already put back), the action stops right away with the "need something to drink" message, without the take-pills animation and sound.
 
 ## 1.0.0 - 2026-12-18
 
