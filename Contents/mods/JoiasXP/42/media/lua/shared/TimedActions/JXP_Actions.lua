@@ -95,10 +95,11 @@ function JXP_PillAction:start()
         end
         self:setActionAnim(CharacterActionAnims.Drink)
     else
-        local first = self.itemIds and self.itemIds[1]
-        local item = first and self.character:getInventory():getItemById(first)
-        if item then self:setOverrideHandModels(nil, item) end
-        self:setActionAnim(CharacterActionAnims.TakePills)
+        -- a garrafa emprestada pode ja ter sido devolvida
+        local msg = JXP.message("no_water")
+        if msg then self.character:Say(msg) end
+        self:forceStop()
+        return
     end
     self.jobItems = jobItems(self.character, self.itemIds)
     setJob(self.jobItems, getText("ContextMenu_Take_pills"), 0.0)

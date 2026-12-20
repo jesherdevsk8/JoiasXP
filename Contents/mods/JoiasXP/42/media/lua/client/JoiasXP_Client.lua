@@ -140,13 +140,20 @@ local function onFillInventoryObjectContextMenu(playerNum, context, items)
     -- so joias vestidas/favoritadas: mostra a opcao para o clique avisar o motivo
     if #jewels == 0 and blocked then jewels[1] = blocked end
 
+    local pillOption = nil
     if #pills == 1 then
         local perk = JXP.pillPerk(pills[1])
         local label = perk and getText("IGUI_JXP_OptTakePillSkill", JXP.perkName(perk))
             or getText("IGUI_JXP_OptTakePill")
-        context:addOption(label, player, onTakePills, pills)
+        pillOption = context:addOption(label, player, onTakePills, pills)
     elseif #pills > 1 then
-        context:addOption(getText("IGUI_JXP_OptTakePills", tostring(#pills)), player, onTakePills, pills)
+        pillOption = context:addOption(getText("IGUI_JXP_OptTakePills", tostring(#pills)), player, onTakePills, pills)
+    end
+    if pillOption and JXP.waterSips(player) <= 0 and not findNearbyDrink(player) then
+        pillOption.notAvailable = true
+        local tip = ISInventoryPaneContextMenu.addToolTip()
+        tip.description = " <RGB:1,0.3,0.3> " .. getText("IGUI_JXP_TT_NeedWater")
+        pillOption.toolTip = tip
     end
 
     if #jewels > 0 then
